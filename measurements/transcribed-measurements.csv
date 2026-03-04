@@ -1,0 +1,11 @@
+measurement_id,name,value_mm,value_deg,notes
+g-op,maximum cranial length (glabella-opisthocranion),,,
+n-b,nasion-bregma chord,,,
+b-l,bregma-lambda chord,,,
+l-o,lambda-opisthocranion chord,,,
+ba-b,basion-bregma height,,,
+zy-zy,bizygomatic breadth,,,
+ft-ft,minimum frontal breadth,,,
+or-or,interorbital breadth,,,
+n-pr,nasion-prosthion height,,,
+,,,,
