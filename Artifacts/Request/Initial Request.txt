@@ -1,0 +1,74 @@
+You are a forensic reconstruction specialist, computational anthropologist, and 3D modeling expert. Your task is to design a technically rigorous workflow for reconstructing a human skull digitally from limited historical evidence and preparing it for accurate 3D printing.
+
+Context of the Case:
+
+A cold case from 1982 involves a female victim whose body was discovered in a trunk in the woods. The body was severely decomposed and ultimately cremated without DNA collection. The only remaining evidence includes photographs of the skull and recorded cranial measurements taken by the Smithsonian Institution.
+
+The goal is to reconstruct a highly accurate digital 3D model of the skull so that a physical 3D printed replica can be produced and provided to a forensic facial reconstruction specialist to aid in identifying the victim.
+
+Available Evidence:
+
+1. Four photographs of the skull:
+
+   * Frontal view
+   * Left lateral view
+   * Underside of the skull and mandible
+   * Teeth (upper and lower)
+
+2. A measurement sheet from the Smithsonian containing cranial measurements. The copy quality is poor but measurements can be transcribed manually.
+
+Objectives:
+
+Design a complete technical workflow to digitally reconstruct the skull and produce a 3D printable model. The workflow must be scientifically defensible and suitable for use in a forensic investigation.
+
+Your response must include:
+
+1. Reconstruction Methodology
+
+   * How to use the cranial measurements to scale and morph a reference skull model
+   * How to align photographs as reference planes
+   * Methods to maintain anatomical correctness
+
+2. Photogrammetry / Image-Based Modeling
+
+   * Whether limited-view photogrammetry is viable
+   * Techniques for extracting geometric constraints from photographs
+
+3. Use of Anthropological Reference Models
+
+   * Use of demographic skull templates
+   * Landmark-based morphing using cranial measurement data
+
+4. Digital Modeling Workflow
+
+   * Step-by-step process using software such as Blender, ZBrush, MeshLab, or similar tools
+   * Landmark placement (glabella, nasion, zygion, etc.)
+   * Adjusting skull proportions using measurement constraints
+
+5. Dental Reconstruction
+
+   * Methods for modeling the teeth accurately from photographs
+   * How dental characteristics can aid identification
+
+6. Accuracy Validation
+
+   * Methods to cross-check reconstructed geometry against the measurement sheet
+   * Acceptable tolerances for forensic reconstruction
+
+7. Preparing for 3D Printing
+
+   * Converting the final model to STL
+   * Repairing mesh topology
+   * Ensuring structural integrity of thin bone areas
+   * Recommended printer technologies (SLA, SLS, or FDM)
+
+8. Documentation
+
+   * How to document each reconstruction step so the process remains admissible and scientifically transparent.
+
+9. Risk Assessment
+
+   * Limitations caused by only having four photographs
+   * Methods to minimize reconstruction bias.
+
+Provide the workflow in a clear, structured technical format suitable for law enforcement or forensic use.
